@@ -17,9 +17,9 @@
 - [Calculate SimPheny Scores and EBM parameters (benchmarking)](analyses/calculate_simpheny_scores_benchmarking.py): Calculate combined p-values using Brown's Empirical Method (EBM), SimPheny Scores, and rho/scale/dof for use udx candidate matches
 - [Calculate SimPheny Scores for Candidate Matches](analyses/calculate_simpheny_scores_discovery.py): Calculate SimPheny Scores for UDx Candidate Matches using rho/scale/dof defined in benchmarking
 
-- [Running Exomiser](exomiser)
+## [Running Exomiser](exomiser)
 
-- #### Figures
+## Figures
     - [Figure 1](figures/Figure_01.ipynb): Patient-to-patient phenotype matching framework for candidate gene prioritization.
     - [Figure 2](figures/Figure_02.ipynb): PhenoSimJaccard measures phenotypic similarity in disease models and patients.
     - [Figure 3](figures/Figure_03.ipynb): Establishing confidence thresholds for SimPheny Matches in the benchmarking cohort.
@@ -27,7 +27,7 @@
     - [Figure 5](figures/Figure_05.ipynb): SimPheny prioritizes candidate genes for diagnostic review in the UDN discovery cohort.
     - [Figure 6](figures/Figure_06.ipynb): Expanding the diagnosed reference cohort increases recovery of diagnostic genes and high-confidence SimPheny candidates.
 
-- #### Supplementary Figures
+## Supplementary Figures
     - [Supplementary Figure 1](figures/Supplementary_Figure_01.ipynb): Derivation of UDN reference, discovery, and benchmarking cohorts used in SimPheny analyses.
     - [Supplementary Figure 2](figures/Supplementary_Figure_02.ipynb): Summary of phenotype annotations in 2,214 UDN probands with jointly called variant data.
     - Supplementary Figure 3:The Human Phenotype Ontology (HPO) is organized as a directed acyclic graph. (flow chart created in Adobe Illustrator)
