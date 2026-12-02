@@ -1,22 +1,21 @@
 ### Supporting analyses and figure scripts for the manuscript "Phenotype-first patient matching with SimPheny identifies diagnostic candidates beyond curated gene associations"
 
-## Contents
-- [Analyses](analyses)
-    - [Phenotype Curation](analyses/phenotype_curation.py): Remove HPO terms relating to prenatal/perinatal history
-    - [Disease Category Assignment](analyses/disease_category_assignment.py): Assign HPO sets to 1 of 23 top-level HPO categoriesy
-    - [Calculate jaccard similarity matrix](analyses/jaccard_similarity_calc.py): Calculate pairwise Jaccard scores for cohort. Custom scoring method defined in [jaccard_custom_scoring_def.py](analyses/jaccard_custom_scoring_def.py). Submit as slurm script via [submit_similarity_calc.sh](analyses/submit_similarity_calc.sh)
-        - Inputs:
-            - Method: "custom_jaccardIC" (scoring method)
-            - File name: path to file a patient ID column and phenotype list column
-            - Data info: output naming convention 
-            - Kind: "omim" (information content source)
-            - Term row: header of column with phenotype list
-            - ID row: header of column with patient identifier
-    - [Identify SimPheny Matches (benchmarking)](analyses/identify_matches_benchmarking.py): Identify SimPheny Matches between diagnosed patients
-    - [Identify SimPheny Matches (candidate discovery)](analyses/identify_matches_candidates.py): Identify SimPheny Matches between the candidate lists of undiagosed patients against a background of diagnosed patients
-    - [p-value Calculation](analyses/calculate_p_values.py): Calculate gene_p, pheno_p for each SimPheny Match. Run as slurm script via [calculate_p_values_slurm.sh](analyses/calculate_p_values_slurm.sh)
-    - [Calculate SimPheny Scores and EBM parameters (benchmarking)](analyses/calculate_simpheny_scores_benchmarking.py): Calculate combined p-values using Brown's Empirical Method (EBM), SimPheny Scores, and rho/scale/dof for use udx candidate matches
-    - [Calculate SimPheny Scores for Candidate Matches](analyses/calculate_simpheny_scores_discovery.py): Calculate SimPheny Scores for UDx Candidate Matches using rho/scale/dof defined in benchmarking
+## Analyses
+- [Phenotype Curation](analyses/phenotype_curation.py): Remove HPO terms relating to prenatal/perinatal history
+- [Disease Category Assignment](analyses/disease_category_assignment.py): Assign HPO sets to 1 of 23 top-level HPO categoriesy
+- [Calculate jaccard similarity matrix](analyses/jaccard_similarity_calc.py): Calculate pairwise Jaccard scores for cohort. Custom scoring method defined in [jaccard_custom_scoring_def.py](analyses/jaccard_custom_scoring_def.py). Submit as slurm script via [submit_similarity_calc.sh](analyses/submit_similarity_calc.sh)
+    - Inputs:
+        - Method: "custom_jaccardIC" (scoring method)
+        - File name: path to file a patient ID column and phenotype list column
+        - Data info: output naming convention 
+        - Kind: "omim" (information content source)
+        - Term row: header of column with phenotype list
+        - ID row: header of column with patient identifier
+- [Identify SimPheny Matches (benchmarking)](analyses/identify_matches_benchmarking.py): Identify SimPheny Matches between diagnosed patients
+- [Identify SimPheny Matches (candidate discovery)](analyses/identify_matches_candidates.py): Identify SimPheny Matches between the candidate lists of undiagosed patients against a background of diagnosed patients
+- [p-value Calculation](analyses/calculate_p_values.py): Calculate gene_p, pheno_p for each SimPheny Match. Run as slurm script via [calculate_p_values_slurm.sh](analyses/calculate_p_values_slurm.sh)
+- [Calculate SimPheny Scores and EBM parameters (benchmarking)](analyses/calculate_simpheny_scores_benchmarking.py): Calculate combined p-values using Brown's Empirical Method (EBM), SimPheny Scores, and rho/scale/dof for use udx candidate matches
+- [Calculate SimPheny Scores for Candidate Matches](analyses/calculate_simpheny_scores_discovery.py): Calculate SimPheny Scores for UDx Candidate Matches using rho/scale/dof defined in benchmarking
 
 - [Running Exomiser](exomiser)
 
