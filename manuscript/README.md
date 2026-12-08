@@ -20,9 +20,9 @@
 ## [Running Exomiser](exomiser)
 
 ## Figures
-- [Figure 1](figures/Figure_01.ipynb): Patient-to-patient phenotype matching framework for candidate gene prioritization.
+- Figure 1: Patient-to-patient phenotype matching framework for candidate gene prioritization. Created in Adobe Illustrator.
 - [Figure 2](figures/Figure_02.ipynb): PhenoSimJaccard measures phenotypic similarity in disease models and patients.
-- Figure 3: Establishing confidence thresholds for SimPheny Matches in the benchmarking cohort. Created in Adobe Illustrator.
+- [Figure 3](figures/Figure_03.ipynb): Establishing confidence thresholds for SimPheny Matches in the benchmarking cohort. Created in Adobe Illustrator.
 - [Figure 4](figures/Figure_04.ipynb): SimPheny outperforms state-of-the-art candidate gene prioritization methods.
 - [Figure 5](figures/Figure_05.ipynb): SimPheny prioritizes candidate genes for diagnostic review in the UDN discovery cohort.
 - [Figure 6](figures/Figure_06.ipynb): Expanding the diagnosed reference cohort increases recovery of diagnostic genes and high-confidence SimPheny candidates.
