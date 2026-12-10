@@ -28,7 +28,7 @@
 - [Figure 6](figures/Figure_06.ipynb): Expanding the diagnosed reference cohort increases recovery of diagnostic genes and high-confidence SimPheny candidates.
 
 ## Supplementary Figures
-- [Supplementary Figure 1](figures/Supplementary_Figure_01.ipynb): Derivation of UDN reference, discovery, and benchmarking cohorts used in SimPheny analyses.
+- Supplementary Figure 1: Derivation of UDN reference, discovery, and benchmarking cohorts used in SimPheny analyses. Created in Adobe Illustrator.
 - [Supplementary Figure 2](figures/Supplementary_Figure_02.ipynb): Summary of phenotype annotations in 2,214 UDN probands with jointly called variant data.
 - Supplementary Figure 3:The Human Phenotype Ontology (HPO) is organized as a directed acyclic graph. (flow chart created in Adobe Illustrator)
 - [Supplementary Figure 4](figures/Supplementary_Figure_04.ipynb): Summary of phenotype annotations in 4,120 Orphanet disease descriptions.
